@@ -1,0 +1,24 @@
+
+{% extends 'base.html' %}
+
+{% block title %}
+My Account
+{% endblock %}
+
+{% block content %}
+
+<h2>My Account</h2>
+
+<h3>Customer Details</h3>
+
+<p><strong>Name:</strong> {{ customer.name }}</p>
+
+<p><strong>Email:</strong> {{ customer.email }}</p>
+
+<p><strong>Contact Number:</strong> {{ customer.contact_number }}</p>
+
+<a href="{% url 'customer_logout' %}">
+    <button type="button">Logout</button>
+</a>
+
+{% endblock %}

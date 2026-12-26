@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>My Orders</h2>
+
+{% for order in orders %}
+
+<div class="order-card">
+
+    <h3>{{ order.order_title }}</h3>
+
+    <p><strong>Description:</strong> {{ order.description }}</p>
+
+    <p><strong>Quantity:</strong> {{ order.quantity }}</p>
+
+    <p><strong>Status:</strong> {{ order.status }}</p>
+
+    <p><strong>Created At:</strong> {{ order.created_at }}</p>
+
+</div>
+
+{% empty %}
+
+<p>You have not placed any orders yet.</p>
+
+{% endfor %}
+
+{% endblock %}
