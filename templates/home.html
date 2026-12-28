@@ -1,15 +1,176 @@
+
 {% extends 'base.html' %}
 
 {% block title %}
-Home - My Website
+Home - AcademicPortal
 {% endblock %}
 
 {% block content %}
 
-<h1>Welcome to Our Website</h1>
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Your Academic Success Starts Here!</h1>
 
-<p>
-    Welcome! Our website is successfully running.
-</p>
+        <p>
+            Get professional academic assistance, assignment support
+            and educational services at one place.
+        </p>
+
+        <a href="{% url 'register' %}" class="btn">
+            Get Started
+        </a>
+
+        <a href="#services" class="btn">
+            Explore Services
+        </a>
+    </div>
+</section>
+
+
+<!-- About Section -->
+<section class="about">
+    <div class="container">
+        <h2>Welcome to AcademicPortal</h2>
+
+        <p>
+            AcademicPortal is your trusted academic support partner.
+            We help students with assignment assistance and educational
+            services to make their academic journey easier.
+        </p>
+    </div>
+</section>
+
+
+<!-- Services Section -->
+<section class="services" id="services">
+    <div class="container">
+        <h2>Our Services</h2>
+
+        <div class="service-list">
+
+            <div class="service-card">
+                <h3>Assignment Help</h3>
+                <p>
+                    Get support with your academic assignments
+                    and project requirements.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Project Assistance</h3>
+                <p>
+                    Get guidance and assistance for your
+                    academic projects.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <h3>Study Support</h3>
+                <p>
+                    Get educational support to improve
+                    your learning experience.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Benefits Section -->
+<section class="benefits">
+    <div class="container">
+        <h2>Why Choose AcademicPortal?</h2>
+
+        <ul>
+            <li>Easy online service access</li>
+            <li>Simple order submission process</li>
+            <li>Student-friendly platform</li>
+            <li>Convenient order tracking</li>
+            <li>Dedicated academic support</li>
+        </ul>
+    </div>
+</section>
+
+
+<!-- Process Section -->
+<section class="process">
+    <div class="container">
+        <h2>How It Works</h2>
+
+        <div class="process-list">
+            <div>
+                <h3>1. Register</h3>
+                <p>Create your AcademicPortal account.</p>
+            </div>
+
+            <div>
+                <h3>2. Choose Service</h3>
+                <p>Select the academic service you need.</p>
+            </div>
+
+            <div>
+                <h3>3. Submit Request</h3>
+                <p>Submit your assignment requirements.</p>
+            </div>
+
+            <div>
+                <h3>4. Track Order</h3>
+                <p>Track your request through your account.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Pricing Section -->
+<section class="pricing" id="pricing">
+    <div class="container">
+        <h2>Affordable Pricing</h2>
+
+        <p>
+            Explore our available academic services and
+            their pricing options.
+        </p>
+
+        <a href="#services" class="btn">
+            Explore Services
+        </a>
+    </div>
+</section>
+
+
+<!-- FAQ Section -->
+<section class="faq">
+    <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How can I use AcademicPortal?</h3>
+        <p>Register an account and explore the available services.</p>
+
+        <h3>Can I track my submitted request?</h3>
+        <p>Yes, you can track your requests through your customer account.</p>
+
+        <h3>How can I contact AcademicPortal?</h3>
+        <p>You can contact us through our contact section.</p>
+    </div>
+</section>
+
+
+<!-- Contact CTA -->
+<section class="contact-cta" id="contact">
+    <div class="container">
+        <h2>Need Academic Assistance?</h2>
+
+        <p>
+            Join AcademicPortal and get started with our services.
+        </p>
+
+        <a href="{% url 'register' %}" class="btn">
+            Register Now
+        </a>
+    </div>
+</section>
 
 {% endblock %}
